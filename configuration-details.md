@@ -1,4 +1,4 @@
-Bellow there is a list of imports we used
+Bellow there is a list of imports that are required
 
 ![image](https://user-images.githubusercontent.com/67064580/104914596-aa763100-598f-11eb-98e8-52ed206d5295.png)
 
